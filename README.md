@@ -1,5 +1,7 @@
 # Berkeley Course Previews
 
+Unfortunately this is probably down indefinitely since the Academic Guide database was retired. The below info remains as an archive 🥀
+
 ## Introduction
 
 This is a simple browser extension that adds a "Show course preview" option to the right-click menu whenever a course name is selected. The option gets data from the same database used by [guide.berkeley.edu](https://guide.berkeley.edu), and displays it in a popup. This allows Berkeley courses to be searched up faster by removing the need to open a new tab and search websites for the desired course, and is particularly good for when only quick information is needed. For detailed information a course catalog like Berkeleytime is recommended.
